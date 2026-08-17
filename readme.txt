@@ -92,7 +92,35 @@ Valid license key should be entered for the plugin to function and to receive au
 == Changelog ==
 Changelog page: https://bricksextras.com/changelog/
 
-= 1.7.1 ( May 06, 2026 ) =
+= 1.7.3 (17 Aug 2026) =
+* [AI Skills] - Compatibility with bricksextras-skills to give AI agents upfront information on elements and features.
+* [General] - Allow BricksExtras conditions and nestable elements to be added via Bricks' abilities API (Bricks 2.4).
+* [General] - Improved handling of common mistakes when configuring via Bricks MCP.
+* [Pro Slider] - Now initializes Splide in builder to remove conflict with Bricks' 2.4 CSS syncing options.
+* [Pro Slider Gallery] - Added option to set aspect-ratio for gallery images.
+* [Pro Slider] - Added edge padding for moving slides away from edges of the slider viewport.
+* [General] - Added better support for dynamic data when set via components props.
+* [General] - New admin pages, layouts and styling.
+* [Image Hotspots] - Now supports Image Hotspots Field for ACF.
+* [Dynamic Table] - Improved sorting with option to set date format and locale.
+* [Builder] - Repositioned X-ray mode toggle from Bricks v2.4 to center, as to not conflict with customizable areas.
+* [Conditions] - Fixed WPMembers condition options not appearing in settings.
+* [Pro Slider Gallery] - Fixed incorrect photoswipe attribute on links when linking to Bricks' lightbox.
+* [Pro Slider] - Fixed slide aria labels not being correct when setting slides as list items.
+* [Pro Slider] - Fixed AutoScroll/Play continuing when both loop and conditional slider enabled.
+* [Dynamic Table] - Fixed export interaction displaying HTML tags for links in cells.
+* [Header Extras] - Fixed Undefined array key PHP and WP_Styles warning if using OpenLiteSpeed.
+* [Header Extras] - Fixed Header Extras options not available on WooCommerce shop page.
+
+= 1.7.2 (16 Jul 2026) =
+* [Calendar] - Event overrides setting changed to event exceptions (can be used to add one-off occurrences as well as modify existing).
+* [Calendar] - Added an option to remove all-day row from timeGrid view.
+* [Calendar] - Added data-calendar-view attribute to enable easier custom CSS targeting for styling specific views.
+* [Calendar] - Fixed exclusion dates not removing events from calendar.
+* [Calendar] - Fixed Bricks filter elements (active filters, reset button) not updating when filtering calendar query loop.
+* [Calendar] - Fixed incompatibility with older versions of FullCalendar being used on same page.
+
+= 1.7.1 (6 May 2026) =
 * [Calendar] - Stable release, migrated to FullCalendar v7, accessibility improvements, new description/location/event display fields.
 * [Add to Calendar] - New element for enabling users to save event details to Google / Outlook / Yahoo calendars.
 * [Dynamic Table] - Sort by numbers now supports formatted values (currency symbols, percentages, commas).
@@ -111,7 +139,7 @@ Changelog page: https://bricksextras.com/changelog/
 * [Media Player] - Fixed "click to play" not triggering for the default UI.
 * [Media Player] - Fixed "Uncaught DOMException" error in Firefox when local poster image set.
 
-= 1.7.0 ( May 06, 2026 ) =
+= 1.7.0 (6 May 2026) =
 * [Calendar] – (Beta) New element for displaying query loop items as events in a calendar view, with support for Bricks' filters and recurring events.
 * [Pro Slider Control] – Added a pagination option for including external pagination dots for sliders.
 * [Page Tours] – Added hashlink navigation to allow users to skip to different parts of page tours via links inside the steps.
@@ -132,7 +160,7 @@ Changelog page: https://bricksextras.com/changelog/
 * [General] – Fixed an issue where quotes and special characters were displayed as HTML entities in certain config settings.
 * [Header Extras] – Fixed an issue where the Bricks' mega menu dropdown was not correctly positioned when placed inside a hidden row.
 
-= 1.6.9 ( Mar 27, 2026 ) =
+= 1.6.9 (27 Mar 2026) =
 * [Color Scheme Toggle] - New element for toggling dark/light/system mode for Bricks color schemes with included view transitions.
 * [General] - All <canvas> elements will now redraw colors when Bricks' color mode toggles from dark/light (applies to charts, QR codes, and audio waveforms).
 * [General Conditions] - Added "Current Taxonomy Term is" and "Current Taxonomy Term is descendant of" conditions.
@@ -147,7 +175,7 @@ Changelog page: https://bricksextras.com/changelog/
 * [Site Breadcrumbs] - Added option to use icons/svgs for separators.
 * [Site Breadcrumbs] - Added inline display option to allow text to wrap as one line.
 
-= 1.6.8 ( Feb 18, 2026 ) =
+= 1.6.8 (18 Feb 2026) =
 * [Toast Notification] - Stable release.
 * [Media Player] - Added an option to have captions enabled by default.
 * [Media Player] - Added an option to have caption language auto-selected.
@@ -165,7 +193,7 @@ Changelog page: https://bricksextras.com/changelog/
 * [General] - Fixed color settings being too small in builder on various elements (since Bricks v2.2).
 * [General] - All BricksExtras dynamic tags are now registered through Bricks' filters rather than a custom provider.
 
-= 1.6.7 ( Jan 30, 2026 ) =
+= 1.6.7 (30 Jan 2026) =
 * [Toast] - (beta) New element for adding container to receive toast notifications.
 * [Toast Notification] - (beta) New element for adding individual notifications and triggers.
 * [Toggle Switch] - Added an option to set the initial state as checked/unchecked.
@@ -173,14 +201,14 @@ Changelog page: https://bricksextras.com/changelog/
 * [Gallery Query Loop] - Fixed the issue preventing gallery output when inside nested loops.
 * [General] - Fixed compatibility for older versions of PHP (7.4).
 
-= 1.6.6 ( Jan 25, 2026 ) =
+= 1.6.6 (25 Jan 2026) =
 * [Site breadcrumbs] - Fixed issue causing dynamic data tags to not render.
 
-= 1.6.5 ( Jan 23, 2026 ) =
+= 1.6.5 (23 Jan 2026) =
 * [Dynamic Chart] Fixed tooltip animation not showing.
 * [Pro Slider] Fixed slide height control not being able to be set.
 
-= 1.6.4 ( Jan 22, 2026 ) =
+= 1.6.4 (22 Jan 2026) =
 * [Licensing] - Added a button to 'revalidate license' after site migration without needing to re-enter the license key.
 * [Licensing] - Now supports defining license key in wp-config.php file via the BRICKSEXTRAS_LICENSE_KEY constant.
 * [Gallery Query Loop] - Now support AJAX pagination via Bricks' pagination element (from Bricks v2.2+).
@@ -192,17 +220,17 @@ Changelog page: https://bricksextras.com/changelog/
 * [General] - Improved in-builder translations. Majority of setting labels now use Bricks' included translations (remaining are in pot file).
 * [Star rating] - Fixed size not applying to custom SVGs.
 
-= 1.6.3 ( Dec 17, 2025 ) =
+= 1.6.3 (17 Dec 2025) =
 * [Dynamic Chart] - Now supports styling chart canvas via Bricks' v2.2 new color options.
 * [Dynamic Chart] - Added support for populating with JSON via Bricks v2.2 'Array' loop type.
 * [Page Tours] - Page steps can now be used with dynamically loaded content.
 * [Page Tours] - Added new interaction triggers for both starting/resuming based on config / user progress.
 * [Favorites] - Fixed issue where counter wouldn't always update immediately if post deleted.
 
-= 1.6.2 ( Dec 10, 2025 ) =
+= 1.6.2 (10 Dec 2025) =
 * [General] - Fixed minification issue of Read More JS file.
 
-= 1.6.1 ( Dec 10, 2025 ) =
+= 1.6.1 (10 Dec 2025) =
 * [Image Hotspots] - New nestable option and support for using with Bricks filters.
 * [Image Hotspot Marker] - New nestable element for adding individual markers to the image.
 * [Pro Slider Control] - New segment options for progress bar and autoplay progress.
@@ -215,12 +243,12 @@ Changelog page: https://bricksextras.com/changelog/
 * [Back to Top] - Fixed incompatibility with Usercentrics.
 * [Pro Tabs] - Fixed adaptive height not animating on the very first tab switch.
 
-= 1.6.0 ( Nov 18, 2025 ) =
+= 1.6.0 (18 Nov 2025) =
 * [Media Player Audio] - New control types will now display conditionally based on current media settings.
 * [Media Player Audio] - Replaced attribute option with new UI for adding download options.
 * [Media Player Control] - Fixed the missing "replay icon" settings on default UI option.
 
-= 1.5.9 ( Nov 17, 2025 ) =
+= 1.5.9 (17 Nov 2025) =
 
 * [Media Player Audio] - Added two new control types: "artist" and "download".
 * [Dynamic Chart] - Can now customize the chart's canvas aspect-ratio.
@@ -229,7 +257,7 @@ Changelog page: https://bricksextras.com/changelog/
 * [Dynamic Lightbox] - Fixed issue which could cause multiple lightboxes to trigger with Bricks' filter elements.
 * [Before After Image] - Fixed issue where input background-color visible in Firefox.
 
-= 1.5.8 ( Nov 11, 2025 ) =
+= 1.5.8 (11 Nov 2025) =
 * [Panaroma Viewer / Scenes] - Stable version. Improved workflow & performance in the builder and added loading spinner and nav instructions overlay.
 * [Social Share] - Added option to set separate custom image and description for Pinterest pinning.
 * [Media Player Control] - Added option to show remaining time in time control.
@@ -238,7 +266,7 @@ Changelog page: https://bricksextras.com/changelog/
 * [Media Player Audio] - Fixed an issue where audio waveform could flicker when changing audio sources via playlist.
 * [Media Player] - Fixed poster-image control inside default UI not picking up poster changes.
 
-= 1.5.7 ( Oct 27, 2025 ) =
+= 1.5.7 (27 Oct 2025) =
 * [Page Tours] (stable) - Out of beta, slight changes to behavior and fixes.
 * [Panorama Viewer] (beta) - New element for navigating panorama images with hotspots, and creating multi-scene virtual tours.
 * [Panorama Scene] (beta) - New element for creating individual panorama scenes with hotspots.
@@ -250,7 +278,7 @@ Changelog page: https://bricksextras.com/changelog/
 * [Pro Accordion] - Fixed 'collapse' event not triggering if sibling item opened.
 * [Site Breadcrumbs] - Fixed the issue where 'exclude product category' not excluding some categories for a large number of categories.
 
-= 1.5.6 ( Sep 18, 2025 ) =
+= 1.5.6 (18 Sep 2025) =
 * [QR Code] - New element for generating custom QR code designs based on dynamic data.
 * [Page Tour & Steps] (beta) New nestable elements for creating a sequence of popovers to guide users through steps.
 * [WP Menu Query] - Added an option to narrow down which items are output - top level items, or sub items of specific menu item.
@@ -266,7 +294,7 @@ Changelog page: https://bricksextras.com/changelog/
 * [Media Player] - Fixed an issue where poster image wouldn't show on Android lock screen if media player had custom title.
 * [Favorites] - Fixed an issue where posts could be removed from favorites list when updated.
 
-= 1.5.5 ( Aug 01, 2025 ) =
+= 1.5.5 (1 Aug 2025) =
 * [General] - Fixed issue that could cause BricksExtras' elements not to register in Bricks v2 (Ex.: when Lazy Blocks plugin active).
 * [Media Player] - New Start Time URL Param option (for creating video timestamp links).
 * [Media Player] - Can now customize all the player keyboard shortcuts.
@@ -276,10 +304,10 @@ Changelog page: https://bricksextras.com/changelog/
 * [WooCommerce Conditions] - "User just purchased product condition" now allows for use on custom thank you pages.
 * [WPGB styler] - Fixed issue where WP Grid Builder defaults could override general style settings for select dropdowns.
 
-= 1.5.4.1 ( Jul 29, 2025 ) =
+= 1.5.4.1 (29 Jul 2025) =
 * [Media Player Audio] - Fixed media player stylesheet file slug.
 
-= 1.5.4 ( Jul 29, 2025 ) =
+= 1.5.4 (29 Jul 2025) =
 * [General] - Support across all elements for Bricks' components feature.
 * [General] - Support using all elements inside nested components.
 * [General] - Added "component scope" option to all elements that control/target other elements.
@@ -319,12 +347,12 @@ Changelog page: https://bricksextras.com/changelog/
 * [Pro Tabs] - Fixed issue where moving tabs could close Bricks' mega menu dropdown to close.
 * [Pro Tabs] - Fixed issue that could cause browser to scroll if tabs placed below tab content.
 
-= 1.5.3 ( Nov 08, 2024 ) =
+= 1.5.3 (8 Nov 2024) =
 * [Pro Countdown] - Added support for city/county timezone format.
 * [Toggle Switch] - Fixed an issue from v1.5.2 preventing toggle to work in some cases.
 * [General] - Added little 'x' next to all elements in builder to help distinguish between native elements when searching. Screenshot: https://d.pr/i/hqhtiS.
 
-= 1.5.2 ( Nov 05, 2024 ) =
+= 1.5.2 (5 Nov 2024) =
 Highlights: https://bricksextras.com/whats-new-bricksextras-v1-5-2/
 
 * [Favorite Button] - New element to allow users to add/remove individual posts to favourite lists / wishlists.
@@ -363,7 +391,7 @@ Highlights: https://bricksextras.com/whats-new-bricksextras-v1-5-2/
 * [Read More] - Prevent ACSS from affecting height transition with interpolate-size.
 * [WooCommerce Conditions] - Added "Product in cart has a coupon applied" condition. Enables you to render elements if the selected product is in the cart and has a valid coupon applied.
 
-= 1.5.1 ( Apr 22, 2024 ) =
+= 1.5.1 (22 Apr 2024) =
 * [Conditions] - Added a new "Current Taxonomy Term Has Child" condition for use on taxonomy archives.
 * [Dynamic Lightbox] - Now supports using Cloudflare CDN image delivery URLs when using gallery mode.
 * [Popovers] - Added two new "action" interactions to allow for controlling via interaction settings.
@@ -374,7 +402,7 @@ Highlights: https://bricksextras.com/whats-new-bricksextras-v1-5-2/
 * [Pro Slider Control] - Fixed an issue where the progress bar value did not match the slide index.
 * [General] - Added more control over ARIA labeling and roles across multiple elements.
 
-= 1.5.0 ( Apr 18, 2024 ) =
+= 1.5.0 (18 Apr 2024) =
 * [Dynamic Tags] - Improved reading time logic to support use with more languages.
 * [Header Search] - Now allows adding text inside the open toggle button.
 * [Image Hotspots] - Added an option to replace icons with custom images for each marker individually.
@@ -383,7 +411,7 @@ Highlights: https://bricksextras.com/whats-new-bricksextras-v1-5-2/
 * [Pro Slider] - Fixed an issue where Splide was adding `role=group` to slides that were list items.
 * [General] - Enhanced keyboard navigation across some elements.
 
-= 1.4.9 ( Apr 16, 2024 ) =
+= 1.4.9 (16 Apr 2024) =
 * [Social Share] - Added more print options, including the ability to print specific parts of the page.
 * [Social Share] - Added an option to customize the subject/body text of email.
 * [Copy to Clipboard] - Added support for copying user-added content from inputs/textareas.
@@ -398,7 +426,7 @@ Highlights: https://bricksextras.com/whats-new-bricksextras-v1-5-2/
 * [Dynamic Table] - Column headings now support using custom functions with the echo tag.
 * [Pro Slider] - Fixed an issue with conditional slider where it could also hide slider controls from nearby sliders.
 
-= 1.4.8 ( Mar 21, 2024 ) =
+= 1.4.8 (21 Mar 2024) =
 * [Popover] - Now supports being used inside query loops using Bricks' infinite scroll.
 * [Social Share] - Added Print button as a new option.
 * [Hotspots] - Exposed the instance so can be controlled via JS (see dev docs).
@@ -407,7 +435,7 @@ Highlights: https://bricksextras.com/whats-new-bricksextras-v1-5-2/
 * [Pro Slider] - Adjusted the default arrow CSS to prevent user uploaded SVGs from being targeted.
 * [Dynamic Table] - Fixed the issue where the table wouldn't complete loading if empty attributes were added to columns.
 
-= 1.4.7 ( Mar 18, 2024 ) =
+= 1.4.7 (18 Mar 2024) =
 * [Modal / Modal Template] - Added the ability to show modal only once per session.
 * [Slide Menu] - Can now use custom icons for the sub menu dropdown button and control over transform/colors.
 * [Read More] - New interactions added to toggle/collapse/expand via Bricks' interactions.
@@ -419,26 +447,26 @@ Highlights: https://bricksextras.com/whats-new-bricksextras-v1-5-2/
 * [Nestable Table] - Fixed the issue where labels weren't updating after changing.
 * [General] - JS Performance improvements on frontend.
 
-= 1.4.6 ( Mar 15, 2024 ) =
+= 1.4.6 (15 Mar 2024) =
 * [Lottie] - Fixed JS error in builder when on hover mode.
 * [Nestable Table] - Added more style settings & better default styles.
 
-= 1.4.5 ( Mar 15, 2024 ) =
+= 1.4.5 (15 Mar 2024) =
 * [Nestable Table] - New element for creating nestable tables. Supports Bricks' AJAX filters, search and pagination, column stacking for mobile and using any elements inside the table.
 
-= 1.4.4 ( Mar 13, 2024 ) =
+= 1.4.4 (13 Mar 2024) =
 * [General] - Security improvement.
 
-= 1.4.3 ( Mar 12, 2024 ) =
+= 1.4.3 (12 Mar 2024) =
 * [Star Ratings] - Fixed issue with icon size not working with SVGs.
 * [Lottie] - Addressed issue with multiple lottie elements not being able to be used when inside a GutenBricks template.
 * [General] - Security patch update.
 
-= 1.4.2 ( Feb 27, 2024 ) =
+= 1.4.2 (27 Feb 2024) =
 * [Header Extras] - Overlay/sticky header now compatible with sites/pages using Bricks' "boxed" layout option.
 * [Dynamic Table] - Fixed an issue where the "echo" dynamic tag wasn't always outputting correctly inside cells.
 
-= 1.4.1 ( Feb 15, 2024 ) =
+= 1.4.1 (15 Feb 2024) =
 * [General] - Added support for elements to be used inside Bricks' new AJAX search results, AJAX filters and AJAX popup content.
 * [Element Interactions] - New "triggers" added in Bricks interactions options for many elements.
 * [Pro Accordion] - New option for toggling accordion behavior across breakpoints.
@@ -458,7 +486,7 @@ Highlights: https://bricksextras.com/whats-new-bricksextras-v1-5-2/
 * [Developer] - Instances for dynamic table / dynamic chart now exposed, now can be used inside filtered content.
 * [Developer] - Lost of helper functions added to allow control elements dynamically via interactions (see interactions tab in docs).
 
-= 1.4.0 ( Dec 1, 2023 ) =
+= 1.4.0 (1 Dec 2023) =
 * [Pro Slider Control] - Added the ability to display data from prev/next or current slides.
 * [Breadcrumbs] - Added an option to remove current page/post title from breadcrumbs.
 * [Dynamic Lightbox] - Added an option to reposition the captions directly underneath the lightbox content.
@@ -470,7 +498,7 @@ Highlights: https://bricksextras.com/whats-new-bricksextras-v1-5-2/
 * [Conditions] - Added != operator to "Author has CPT" entry condition.
 * [General] - Elements/features will now continue to function if the license is removed from client sites (needs to be active to receive updates).
 
-= 1.3.9 ( November 17, 2023 ) =
+= 1.3.9 (17 Nov 2023) =
 * [Pro Slider] - Now supports multiple synced sliders.
 * [Pro Slider] - New option for allowing independent slider scrolling when using syncing.
 * [Fluent Forms] - Submit button styling will now override Fluent Forms new default inline styles.
@@ -478,11 +506,11 @@ Highlights: https://bricksextras.com/whats-new-bricksextras-v1-5-2/
 * [Pro Tabs] - Addressed an issue causing first item to be open in mobile accordion.
 * [General] - Fixed stdClass() issue.
 
-= 1.3.8 ( November 09, 2023 ) =
+= 1.3.8 (9 Nov 2023) =
 * [Slide Menu] - Fixed WordPress 6.4 preventing slide menu from opening in some cases.
 * [General] - Fixed CSS from v1.3.7 causing a few ACSS variables to not be applied.
 
-= 1.3.7 ( November 07, 2023 ) =
+= 1.3.7 (7 Nov 2023) =
 * [Copy to Clipboard] - New nestable button element for copying text from elements, or from dynamic data.
 * [Dynamic Lightbox] - Added support for captions (for both gallery and manual link options).
 * [Pro Slider] - Added gradient fade effect option for 'loop' sliders.
@@ -499,13 +527,13 @@ Highlights: https://bricksextras.com/whats-new-bricksextras-v1-5-2/
 * [Pro Tabs] - Fixed z-index issue with animated tabs showing behind tab background color.
 * [Site Breadcrumbs] - Fixed issue where the 'name' attribute wasn't being output on the 'blog' page.
 
-= 1.3.6 ( September 21, 2023 ) =
+= 1.3.6 (21 Sep 2023) =
 * [General] Support for Bricks' infinite scroll + AJAX pagination added to all interactive elements.
 * [WPGB Facet Styler] Added more style controls for dropdowns (multiple selection).
 * [Star Rating] Fixed an issue from v1.3.5 with some dynamic tags not working for star values.
 * [Pro Slider Gallery] Added "offset" option for images.
 
-= 1.3.5 ( September 19, 2023 ) =
+= 1.3.5 (19 Sep 2023) =
 * [Pro Tabs] New nestable element for adding accessible tabs with mobile accordion.
 * [WPGB Facet Styler] - A new element based on WP Grid Builder's facet element for easier and comprehensive styling.
 * [Popover] Added an option for popover to follow cursor.
@@ -520,7 +548,7 @@ Highlights: https://bricksextras.com/whats-new-bricksextras-v1-5-2/
 * [Header Extras] - Fix issue where sticky header wouldn't be applied when using across multiple header templates.
 * [Star Rating] Addressed PHP deprecation notice for PHP 8.1+.
 
-= 1.3.4 ( August 30, 2023 ) =
+= 1.3.4 (30 Aug 2023) =
 * [General Conditions] - Added "Date field value", "Datetime field value", "Has child category", "TranslatePress language", "Author has CPT entry" and "At least 1 entry exists (for the selected CPT)" conditions.
 * [WooCommerce Conditions] - Added "Product allows backorders", "Product on backorder", "Product upsell count", "Product Cross-sell count", "Product has category" and "Product has tag" conditions.
 * [Pro Slider] - Added "intersection" options to autoplay & autoscroll, for starting only when slider comes into view.
@@ -531,7 +559,7 @@ Highlights: https://bricksextras.com/whats-new-bricksextras-v1-5-2/
 * [Member Conditions] - Fixed an issue with EDD subscriptions product dropdown not displaying.
 * [General Conditions] - Fixed an issue that could cause JetEngine custom fields not to display on archive pages.
 
-= 1.3.3 ( August 02, 2023 ) =
+= 1.3.3 (2 Aug 2023) =
 * [WooCommerce Conditions] - New conditions based around products/cart/users.
 * [General Conditons] - New general conditions (now 24 in total) for various common use-cases within WP. Added these: Body classes, Current day of month, Current month, Current year, Has custom excerpt, Has post content, Language (Polylang), Loop item number, Published during the last.
 * [Membership Conditions] - Added Paid Membership Pro.
@@ -539,18 +567,18 @@ Highlights: https://bricksextras.com/whats-new-bricksextras-v1-5-2/
 * [Pro Accordion] - Improved the scroll-to logic to make it easier to have reader-friendly hash links when using loops.
 * [General] - Improvement on Lenis support, to make sure popup type elements are still scrollable if they contain content larger than the viewport height.
 
-= 1.3.2 ( July 31, 2023 ) =
+= 1.3.2 (31 Jul 2023) =
 * [Membership Conditions] - Added SureMembers (Access group) condition.
 * [General Conditions] - Added "Page type", "Page parent" and "WPML language" conditions.
 * [Modal/OffCanvas/Lightbox] - Added support for stopping scroll when opened if using Lenis smooth scrolling (like with BricksForge).
 * [Pro Slider] - Fixed an issue with clip direction not being applied.
 * [General] - Fixed PHP warning for PHP 8.2.
 
-= 1.3.1 ( July 27, 2023 ) =
+= 1.3.1 (27 Jul 2023) =
 * [Conditions] - Fixed an issue where some conditions weren't being applied.
 * [Conditions] - Added WishList Member condition.
 
-= 1.3.0 ( July 27, 2023 ) =
+= 1.3.0 (27 Jul 2023) =
 * [Conditions] - Added the first batch of extra conditions to Bricks for a variety of use cases + integrations with membership plugins.
 * [Dynamic Lightbox] - Added support for adding custom prev/next buttons inside lightbox content area when using nest elements and grouping.
 * [Site Breadcrumbs] - Added truncate option to add post title character limit.
@@ -564,17 +592,17 @@ Highlights: https://bricksextras.com/whats-new-bricksextras-v1-5-2/
 * [General] - Fixed an issue where Piotnet Grid's AJAX search facet wouldn't work.
 * [General] - Improved how element CSS is being added to allow for elements to be used inside post content area or inside Bricks' popup templates.
 
-= 1.2.9 ( June 16, 2023 ) =
+= 1.2.9 (16 Jun 2023) =
 * [General] - Compatibility for Bricks v1.8.1+.
 * [Pro Accordion] - Improve default structure (heading instead of text element for accordion title).
 * [Pro Accordion] - Improve how Schema markup is added to allow for use with Perfmatters' "delay until user interaction" setting.
 * [Fluent Form] - Added checkbox typography settings.
 * [Fluent Form] - New style settings for form wrapper.
 
-= 1.2.8 ( June 02, 2023 ) =
+= 1.2.8 (2 Jun 2023) =
 * [Pro Slider] - Fixed the issue that was causing the new autoplay control to not be correctly synced with the slider.
 
-= 1.2.7 ( June 02, 2023 ) =
+= 1.2.7 (2 Jun 2023) =
 * [WS Form] - New element for adding/styling individual WS Form forms.
 * [Dynamic Lightbox] - No longer restricted by styling by class only.
 * [Evergreen Countdown] - Added "redirect to URL" to actions.
@@ -593,7 +621,7 @@ Highlights: https://bricksextras.com/whats-new-bricksextras-v1-5-2/
 * [Pro Slider] - Fixed the width issue in Safari when combining gallery links and autoWidth setting.
 * [interactive Cursor] - Fixed the issue where cursor would remain expanded after back to top was hidden.
 
-= 1.2.6 ( May 10, 2023 ) =
+= 1.2.6 (10 May 2023) =
 * [Evergreen Countdown] - New element for evergreen countdowns.
 * [Dynamic Chart] - New query loop option for dynamically adding new data points.
 * [Header Search] - Added "expand" search type.
@@ -612,7 +640,7 @@ Highlights: https://bricksextras.com/whats-new-bricksextras-v1-5-2/
 * [Table of Contents] - Fixed an issue where adding non-numeric values in offset wasn't accepted.
 * [Modal] - Fixed an issue where the very bottom of the modal sometimes wasn't visible on mobile devices.
 
-= 1.2.5 ( Apr 12, 2023 ) =
+= 1.2.5 (12 Apr 2023) =
 * [Adjacent Posts] - New Query Loop extension for building custom prev/next post layout.
 * [Related Posts] - New Query Loop extension for displaying related posts within specific taxonomies.
 * [General] - Support added for JetSmartFilters for using the elements inside loops being filtered (Modal, Lightbox, OffCanvas, Pro Accordion, Social Share, Read More, Pro Slider & Popover).
@@ -630,7 +658,7 @@ Highlights: https://bricksextras.com/whats-new-bricksextras-v1-5-2/
 * [Header Search] - Fixed an issue with icons not changing size/colors if using custom SVGs.
 * [Dynamic Table] - Fixed an issue with "if no rows found" text not being customizable when pagination is disabled.
 
-= 1.2.4 ( Mar 09, 2023 ) =
+= 1.2.4 (9 Mar 2023) =
 * [Social Share] - New element for adding social share buttons.
 * [Site Breadcrumbs] - New element for adding site-wide breadcrumbs.
 * [Modal] - Now supports being inside nested query loops (up to 3 levels deep).
@@ -652,12 +680,12 @@ Highlights: https://bricksextras.com/whats-new-bricksextras-v1-5-2/
 * [Modal] - Fixed the issue with close button not triggering if multiple modals are open simultaneously.
 * [Slide Menu] - Fixed the issue of not correctly outputting menu when populating `menu slug` using dynamic tags.
 
-= 1.2.3 ( Jan 26, 2023 ) =
+= 1.2.3 (26 Jan 2023) =
 * [Read More] - Accessibility improvement (aria-expanded label).
 * [Dynamic Lightbox] - Fixed specificity issue causing width to appear incorrectly in builder.
 * [General] - Fixed an issue with Bricks v1.6.2 where some style settings were hidden if class selected.
 
-= 1.2.2 ( Jan 23, 2023 ) =
+= 1.2.2 (23 Jan 2023) =
 * [Content Timeline] - New element for creating content timeline layouts.
 * [X-Ray Mode] - In-builder option for quickly viewing layout structures visually.
 * [Dynamic Lightbox] - Added "gallery" option to lightbox content for pulling in galleries into single lightbox.
@@ -669,12 +697,12 @@ Highlights: https://bricksextras.com/whats-new-bricksextras-v1-5-2/
 * [Header Extras] - Slight CSS change to avoid small jump if header set to be sticky immediately after scrolling.
 * [General] - Removed various default CSS settings for better support for mobile-first.
 
-= 1.2.1 ( Jan 04, 2023 ) =
+= 1.2.1 (4 Jan 2023) =
 * [Pro Slider / Gallery] - Added an option to change the slide list HTML tag (for changing to <ul> lists etc. if needed).
 * [Interactive Cursor] - Fixed the issue where cursor wasn't visible on some desktop devices that have touchscreen.
 * [Header Extras] - Fixed breakpoint issue causing warning with some older versions of PHP.
 
-= 1.2.0 ( Jan 03, 2023 ) =
+= 1.2.0 (3 Jan 2023) =
 * [Header Extras] - New features added to Bricks' header template - (overlay headers, sticky on scroll, hide header after scrolling X added to any breakpoint globally, or per page/template).
 * [Header Row] - New element for more easily building headers in bricks (supports conditionally appearing in overlay or sticky headers, change styles when sticky etc).
 * [Pro Slider] - Added an option to change all aria-labels for pagination, nav arrows etc.
@@ -691,7 +719,7 @@ Highlights: https://bricksextras.com/whats-new-bricksextras-v1-5-2/
 * [Dynamic Lightbox] - Fixed an issue with overflow resetting to "auto" on mobile.
 * [Table of Contents] - Fixed an issue where collapse depth wouldn't apply.
 
-= 1.1.9 ( Nov 23, 2022 ) =
+= 1.1.9 (23 Nov 2022) =
 * [Pro Accordion] - New element for building nestable and accessible accordions.
 * [Table of Contents] - Now supports different open/close positions at different screen widths.
 * [Pro Slider] - Added support for Bricks v.1.5.6 interactions (for triggering fadein type animations on elements inside slides).
@@ -699,7 +727,7 @@ Highlights: https://bricksextras.com/whats-new-bricksextras-v1-5-2/
 * [Dynamic Table] - Added an option to change "no records found" text if there are no rows.
 * [Toggle Switch] - Added an option to disable labels and just use the toggle switch.
 
-= 1.1.8 ( Nov 15, 2022 ) =
+= 1.1.8 (15 Nov 2022) =
 * [Toggle Switch] - Added label layout controls to allow for stacking labels on mobile.
 * [Toggle Switch / Switcher] - Accessibility improvement - tablist/tabpanel & ARIA labels added when using multiple labels like tabs.
 * [Back to Top] - Fixed BricksProps CSS overriding the button SVG.
@@ -707,7 +735,7 @@ Highlights: https://bricksextras.com/whats-new-bricksextras-v1-5-2/
 * [Read More] - Fixed read more not always opening when inside query loops.
 * [Dynamic Table] - Fixed an issue with columns not being resizable.
 
-= 1.1.7 ( Nov 10, 2022 ) =
+= 1.1.7 (10 Nov 2022) =
 * [Back to Top] - New element for creating animated back to top buttons.
 * [Interactive Cursor] - New element for adding cursors that interact with other elements.
 * [Popovers/Tooltips] - New element for adding popovers or tooltips to elements.
@@ -716,10 +744,10 @@ Highlights: https://bricksextras.com/whats-new-bricksextras-v1-5-2/
 * [Fluent Form] - Added "progress steps" to progress bar style controls.
 * [Lightbox] - Fixed the issue where CSS grid inside lightbox content wouldn't display correctly inside the builder.
 
-= 1.1.6 ( Oct 30, 2022 ) =
+= 1.1.6 (30 Oct 2022) =
 * [Pro Slider] Fixed a bug with the counter being blank unless navigated.
 
-= 1.1.5 ( Oct 28, 2022 ) =
+= 1.1.5 (28 Oct 2022) =
 * [Pro Slider Control] - Added an option to create custom navigation arrows/buttons for Slider.
 * [Pro Slider Gallery] - Added an ability to link gallery images to Bricks' Lightbox.
 * [Dynamic Table] - Added "static" option - add rows/cells manually without query loop.
@@ -729,7 +757,7 @@ Highlights: https://bricksextras.com/whats-new-bricksextras-v1-5-2/
 * [Dynamic Lightbox] - Added "manual links" option to populate content dynamically from links. Supports images/videos/iFrames.
 * [Modal] - Fixed the issue with exit intent trigger not triggering in Safari.
 
-= 1.1.4 ( Oct 21, 2022 ) =
+= 1.1.4 (21 Oct 2022) =
 * [Reading Progress Bar] - New element for adding reading progress bars based on scroll position of containers, or of the whole page.
 * [Before / After Image] - New element for adding accessible before/after image sliders.
 * [Table of Contents] - Added option to automatically use heading text for the anchor links.
@@ -741,13 +769,13 @@ Highlights: https://bricksextras.com/whats-new-bricksextras-v1-5-2/
 * [Dynamic Table] - Fixed the issue with certain characters ( åäö ) not displaying correctly inside the builder.
 * [Dynamic Lightbox] - Removed the default 900px max-width restriction on the container.
 
-= 1.1.3 ( Oct 13, 2022 ) =
+= 1.1.3 (13 Oct 2022) =
 * [Pro Slider] - Added option to change "focus" (was originally set to "center" as default).
 * [Pro Slider] - Added controls for navigation by mouse wheel.
 * [Pro Slider] - Reduced default slide padding and now no default padding if using code element to add custom slides.
 * [Image Hotspots] - Better style control over marker icon.
 
-= 1.1.2 ( Oct 07, 2022 ) =
+= 1.1.2 (7 Oct 2022) =
 * [Pro Slider] - New element for building sliders/carousels.
 * [Pro Slider Control] - New element for adding extras to sliders: Progress bars, counters, autoplay play/pause button.
 * [Pro Slider Gallery] - New element for allowing to use the Pro Slider for dynamic galleries ex.: use ACF Gallery field or Meta Box Image Advanced or Media Library as the source of slide images.
@@ -760,17 +788,17 @@ Highlights: https://bricksextras.com/whats-new-bricksextras-v1-5-2/
 * [OffCanvas] - Fixed issue where Safari that would cause lazy loaded images not to render.
 * [Developer docs] - gLightbox instance now exposed, so lightbox can be controlled programmatically easily.
 
-= 1.1.1 ( Sep 14, 2022 ) =
+= 1.1.1 (14 Sep 2022) =
 * [Header Search] - Fixed an issue with return (enter) key in Safari causing the search form to close.
 * [Fluent Forms] - Switched over some control types to allow for CSS variables.
 * [Modal] - When using custom link for closing, browser will now follow the link after closing the modal.
 * [General] - Addressed an issue that was causing styling not to be applied when elements were being pulled from other templates inside of templates (ex.: the "template" element or "post content" element).
 * [Modal/OffCanvas] - Fixed issue with "template" versions that would cause the "hide in builder" setting to reset sometimes when moving the elements in the structure panel.
 
-= 1.1 ( Sep 13, 2022 ) =
+= 1.1 (13 Sep 2022) =
 * [General] - Fixed an issue where inline CSS wasn't correctly output on some installs.
 
-= 1.0.9 ( Sep 12, 2022 ) =
+= 1.0.9 (12 Sep 2022) =
 * [Header Search] - New element for creating different types of header searches.
 * [Lottie] - New element for adding interactive Lottie animations.
 * [Toggle Switch] - New element for adding toggle switches (supports multiple toggles).
@@ -787,18 +815,18 @@ Highlights: https://bricksextras.com/whats-new-bricksextras-v1-5-2/
 * [General] - Minor CSS specificity changes for Bricks v1.5.1.
 * [General] - Performance improvement for element CSS to prevent FOUC (also now respects user preferred CSS loading method as set in Bricks settings - inline or external files)
 
-= 1.0.8 ( Aug 23, 2022 ) =
+= 1.0.8 (23 Aug 2022) =
 * [Dynamic tag - Loop Index] - New tag "x_loop_index" for count inside query loops (with offset filter).
 * [Interactive features] - Now available for the div and block elements.
 * [Modal, Lightbox] - Added flex layout controls to main "content" settings for easier control over the inner content layout.
 * [Table of Contents] - Now supports including headings found inside separate containers.
 * [Burger Trigger] - Added "active line color" control.
 
-= 1.0.7 ( Aug 17, 2022 ) =
+= 1.0.7 (17 Aug 2022) =
 * [Modal] - Added option to disable scroll when open.
 * [Star Rating] - Improved logic for star rating to avoid issue when using empty values from dynamic data.
 
-= 1.0.6 ( Aug 16, 2022 ) =
+= 1.0.6 (16 Aug 2022) =
 * [Dynamic Lightbox] - New element for being able to popup dynamic content from inside post loops.
 * [Offcanvas, Modal] - New nestable elements to replace older versions (previous "template" versions still available for backward compatibility or if you prefer to use templates).
 * [Read More / Less, Header Notification Bar, Pro Alert, Shortcode Wrapper, Pro Alert] - now supports nesting elements.
@@ -812,21 +840,21 @@ Highlights: https://bricksextras.com/whats-new-bricksextras-v1-5-2/
 * [General] - A few small CSS fixes to account for Bricks v1.5's new default CSS.
 * [General] - Added support for Bricks' experimental feature "Add Element ID & class only as needed" (elements that need the element ID to function, will have an ID added automatically if there isn't one).
 
-= 1.0.5 ( Jul 31, 2022 ) =
+= 1.0.5 (31 Jul 2022) =
 * Fixed a fatal error due to change in the attributes of bricks/element/render_attributes filter.
 
-= 1.0.4 ( Jul 05, 2022 ) =
+= 1.0.4 (5 Jul 2022) =
 * [Dynamic Table] - Added option to specify column data type as "number", to allow for sorting by numbers.
 * [Dynamic Table] - Now allows for HTML tags from WYSIWYG fields inside the cells.
 * [Slide Menu] - Added "text indent" setting for indenting nested sub menu items.
 * [Image Hotspots] - Fixed the issue where marker background style wasn't visible.
 * [Table of Contents] - Fixed the issue with unique ID setting causing table not to show.
 
-= 1.0.3 ( Jun 24, 2022 ) =
+= 1.0.3 (24 Jun 2022) =
 * [Parallax] - Improved the parallax scroll feature, new "default" setting for all devices.
 * [Star Rating] - Small improvement for the default CSS.
 
-= 1.0.2 ( Jun 21, 2022 ) =
+= 1.0.2 (21 Jun 2022) =
 * [Dynamic Chart] - New element for displaying line/bar charts using dynamic data.
 * [Read More/Less] - New element for expanding/revealing content.
 * [Star Rating] - New element for displaying star ratings (for testimonials, reviews etc).
@@ -838,11 +866,11 @@ Highlights: https://bricksextras.com/whats-new-bricksextras-v1-5-2/
 * [OffCanvas] - Added an option to prevent site scrolling when open.
 * [Modal & OffCanvas] - iFrame embeds, videos and forms inside will now be automatically reset/stopped when closed.
 
-= 1.0.1 ( Jun 08, 2022 ) =
+= 1.0.1 (8 Jun 2022) =
 * [Image Hotspots] - Added the ability to control animation for popovers.
 * [Fluent Form] - Fixed the issue with box-shadow not being applied.
 * [General] - Fixed an error when using WP Toolkit searching for updates.
 * [General] - Fixed an error if Bricks theme is deactivated with BricksExtras still active.
 
-= 1.0.0 ( Jun 06, 2022 ) =
+= 1.0.0 (6 Jun 2022) =
 * Initial release.
