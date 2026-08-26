@@ -17,7 +17,7 @@ Current elements:
 1.	Back to Top
 2.	Before / After Image
 3.	Burger Trigger
-4.	Calendar and Add to Calendar
+4.	Calendar, Add to Calendar and Calendar Control
 5.	Color Scheme Toggle
 6.	Content Switcher
 7.	Content Timeline
@@ -91,6 +91,15 @@ Valid license key should be entered for the plugin to function and to receive au
 
 == Changelog ==
 Changelog page: https://bricksextras.com/changelog/
+
+= 1.7.4 (26 Aug 2026) =
+* [Calendar Control] - New nestable element for adding external controls to a calendar element.
+* [Calendar] - Added option to automatically skip to view showing next available event on page load or when filters used.
+* [Calendar] - Can now add navigation limits for a fixed or relative date range.
+* [Calendar] - The More events text in daygrid view is now customizable.
+* [Site Breadcrumbs] - Can now output breadcrumb schema as JSON-LD instead of microdata.
+* [Site Breadcrumbs] - Added bricksextras/breadcrumbs/items filter for easier customizing of breadcrumbs.
+* [Social Share] - Six new share buttons for AI assistants: Claude, Google AI, ChatGPT, Grok, Perplexity, and Mistral AI.
 
 = 1.7.3 (17 Aug 2026) =
 * [AI Skills] - Compatibility with bricksextras-skills to give AI agents upfront information on elements and features.
