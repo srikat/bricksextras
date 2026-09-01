@@ -92,6 +92,18 @@ Valid license key should be entered for the plugin to function and to receive au
 == Changelog ==
 Changelog page: https://bricksextras.com/changelog/
 
+= 1.7.5 (1 Sep 2026) =
+* [Color Scheme Toggle] - Now supports toggling native light-dark() color schemes (ACSS v4+ and similar), in addition to Bricks' own.
+* [Add to calendar] - Now supports both live/office Outlook accounts.
+* [Modal] - Better support for triggering modals from inside other modals, with ESC key only closing the topmost one.
+* [Modal] - Added new interaction for closing all open modals at once (bricksextras.modal.closeAll).
+* [Modal] - Fixes Disable scroll option not preventing iOS momentum scroll.
+* [Pro Slider Control] - Fixes not pausing autoplay when hover/focusing on external controls (if enabled in slider's settings).
+* [Calendar] - Fixes some events not appearing in calendar when Bricks filters already selected on page load.
+* [Read More] - Fixed read more always expanded if inside tabs opened with URL param.
+* [Panorama Viewer] - Fixes issue where arrow-key rotation could spin continuously if focused hotspot lost focus mid-rotation.
+* [General] - Updated JS libraries to latest versions.
+
 = 1.7.4 (26 Aug 2026) =
 * [Calendar Control] - New nestable element for adding external controls to a calendar element.
 * [Calendar] - Added option to automatically skip to view showing next available event on page load or when filters used.
