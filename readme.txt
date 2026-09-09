@@ -92,6 +92,13 @@ Valid license key should be entered for the plugin to function and to receive au
 == Changelog ==
 Changelog page: https://bricksextras.com/changelog/
 
+= 1.7.6 (9 Sep 2026) =
+* [Licensing/Updates] - Upgraded internal release system with additional validation checks for update packages.
+* [Calendar] - Added ability to display recurring event dates inside AJAX popup via `data-x-event` attributes.
+* [General] - Custom easing options added for elements that use the slide up function. (accordion, tabs, slide menu, notification bar, table of contents).
+* [Toggle Switch] - Added option to set toggle via URL param.
+* [Read More] - Fixed issue where a Read More inside a hidden container could stop expanding after the container was toggled.
+
 = 1.7.5 (1 Sep 2026) =
 * [Color Scheme Toggle] - Now supports toggling native light-dark() color schemes (ACSS v4+ and similar), in addition to Bricks' own.
 * [Add to calendar] - Now supports both live/office Outlook accounts.
