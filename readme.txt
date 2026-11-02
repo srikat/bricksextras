@@ -92,6 +92,32 @@ Valid license key should be entered for the plugin to function and to receive au
 == Changelog ==
 Changelog page: https://bricksextras.com/changelog/
 
+= 1.7.7 (2 Nov 2026) =
+* [Static Mode] - Elements and features now support being used on sites exported to static sites.
+* [Components] - All elements now fully support being used in the block editor inside Bricks components.
+* [Calendar] - New "event popup" dynamic tags to show the clicked event's details in an event popup, supported on static sites.
+* [Calendar] - Dates with am/pm now display correctly, Locale setting accepts WordPress-style values such as en_GB.
+* [Media Player] - Bunny Stream captions also work with mp4 URLs, and are included with the page, supporting page caching and static sites.
+* [Media Player] - Improved handling of waveform caching to prevent invalid audio URLs being saved. Posters for unavailable YouTube/Vimeo videos no longer slow page load.
+* [Pro Slider] - All inner animation types now supported. Fixed issue with 'Run only once' option and inner animations staying hidden on repeat loops.
+* [Conditions] - Improved accuracy of conditions, including WooCommerce order and cart checks, date conditions and visitor language matching. WooCommerce conditions now hide the element if WooCommerce is deactivated.
+* [Dynamic Lightbox] - Added option to disable preloading adjacent slides for grouping & improved accessibility when displaying iFrames.
+* [Dynamic Tags] - Fixed error if invalid filter values used. Deprecated x_url_parameter falls back to Bricks' native tag.
+* [Pro Tabs] - Fixed 'Adaptive Height' setting the height to 0 if tabs were hidden on page load.
+* [Header Extras] - Sticky header now inherits boxed layout widths and fades correctly on both scroll up and down.
+* [Favorites] - Tooltip now available when the button is disabled; favorite data can no longer save to non-public posts & favorite meta fields no longer show as default custom fields.
+* [Shortcode Wrapper] - Inner content is no longer processed twice.
+* [Countdown] - Fixed issue where set date could be an hour out across daylight saving changes.
+* [Color Scheme Toggle] - Fixed aria-checked not staying in sync across multiple buttons.
+* [Panorama Viewer] - Fixed scrolling issue when trying to zoom in Firefox.
+* [Licensing/Updates] - Stricter handling of data from the update server.
+* [General] - Security: Hardened sanitization for lightboxes, popovers and dynamic tag output.
+* [General] - Custom attribute options now validated based on the tag they're being added to.
+* [General] - Hidden element content now use template tags and only load when shown.
+* [General] - Improved initialization and better error handling to avoid conflicts with other libraries/elements on the page.
+* [General] - Performance improvements for inside Bricks and the block editor.
+* [General] - Updated JS libraries to the latest versions.
+
 = 1.7.6 (9 Sep 2026) =
 * [Licensing/Updates] - Upgraded internal release system with additional validation checks for update packages.
 * [Calendar] - Added ability to display recurring event dates inside AJAX popup via `data-x-event` attributes.
