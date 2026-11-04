@@ -92,6 +92,11 @@ Valid license key should be entered for the plugin to function and to receive au
 == Changelog ==
 Changelog page: https://bricksextras.com/changelog/
 
+= 1.7.8 (4 Nov 2026) =
+* [Calendar] - Query filters can now filter the Calendar on Brickstatic exports.
+* [Dynamic Lightbox] - Added "Lightbox slide visible" interaction trigger for targeting the visible slide with grouping enabled.
+* [Media Playlist] - Remembered playback position now saved per playlist to avoid pages sharing templates showing the wrong video.
+
 = 1.7.7 (2 Nov 2026) =
 * [Static Mode] - Elements and features now support being used on sites exported to static sites.
 * [Components] - All elements now fully support being used in the block editor inside Bricks components.
