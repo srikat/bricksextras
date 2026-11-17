@@ -92,6 +92,9 @@ Valid license key should be entered for the plugin to function and to receive au
 == Changelog ==
 Changelog page: https://bricksextras.com/changelog/
 
+= 1.7.9 (17 Nov 2026) =
+* [Admin Settings] - Fixed issue where settings could appear unchecked on sites using a persistent object cache (such as Redis), which could switch them off on the next save.
+
 = 1.7.8 (4 Nov 2026) =
 * [Calendar] - Query filters can now filter the Calendar on Brickstatic exports.
 * [Dynamic Lightbox] - Added "Lightbox slide visible" interaction trigger for targeting the visible slide with grouping enabled.
