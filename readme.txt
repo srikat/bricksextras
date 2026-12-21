@@ -92,6 +92,30 @@ Valid license key should be entered for the plugin to function and to receive au
 == Changelog ==
 Changelog page: https://bricksextras.com/changelog/
 
+= 1.7.10 (21 Dec 2026) =
+* [Pre Loader] - New template type for adding preloaders to display before page loads.
+* [Conditions] - New "In block editor" condition to show or hide elements in components when they're being viewed inside of the block editor.
+* [Pro Slider] - (Bricks v2.5) Improved builder compatibility, sliders with hash navigation enabled no longer move or reload the canvas.
+* [Calendar] - (Bricks v2.5) fixed filters not filtering events inside calendar.
+* [Calendar] - Added option to hide second date for list view.
+* [Calendar] - Impossible dates or extreme recurring values can no longer freeze the calendar.
+* [Popover] - Added component scope for tooltip selectors. Tooltip content now output in template tags in footer.
+* [Dynamic Chart] - Added option to output data as table for screen readers.
+* [Toast] - Added a progress bar option to toast notification showing the time left before closing, pausing on hover and focus.
+* [Static mode] - Faster page rendering and more accurate file lists for static exporters, built from the elements on the page.
+* [Table of Contents] - "Use heading text" now creates working IDs for headings in non-Latin scripts (e.g. Chinese, Hebrew, Arabic).
+* [Pro Slider Control] - Fixed the Play/Pause control having no accessible name until autoplay starts, and hover/focus resuming a slider the user had paused.
+* [Header Extras] - Fixed page settings not overriding the single template's settings when a page is displayed through a single template.
+* [Dynamic Lightbox] - Fixed lightbox interactions targeting the wrong lightbox slide when grouping enabled.
+* [Lottie] - Stylesheets & expression options (in full version) disabled by default for security (filter to enable)
+* [Media Player] - Fixed issue where captions could duplicate on some HLS streams.
+* [Media Player] - Fixed custom labels not reaching the announcer for screen readers.
+* [Media Player] - Player files now load correctly when WordPress is installed in a subfolder.
+* [Woo Conditions] -"Product in cart has coupon applied" now follows all of the coupon's rules (categories, exclusions, variations) and can be used inside AJAX popups.
+* [General] - Accessibility improvements: new aria-label & reduced motion settings, screen reader announcers for button changes & improved keyboard navigation for interactive elements nested inside other interactive elements & popups. Escape key now always closes whichever element is currently open at the top level.
+* [General] - Improved settings labels for in-builder translations. ​
+* [General] - Header hide-on-scroll, parallax and Lottie interactivity now run on built-in code instead of JS libraries.
+
 = 1.7.9 (17 Nov 2026) =
 * [Admin Settings] - Fixed issue where settings could appear unchecked on sites using a persistent object cache (such as Redis), which could switch them off on the next save.
 
