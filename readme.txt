@@ -92,7 +92,7 @@ Valid license key should be entered for the plugin to function and to receive au
 == Changelog ==
 Changelog page: https://bricksextras.com/changelog/
 
-= 1.7.10 (21 Dec 2026) =
+= 1.8.0 (21 Dec 2026) =
 * [Pre Loader] - New template type for adding preloaders to display before page loads.
 * [Conditions] - New "In block editor" condition to show or hide elements in components when they're being viewed inside of the block editor.
 * [Pro Slider] - (Bricks v2.5) Improved builder compatibility, sliders with hash navigation enabled no longer move or reload the canvas.
